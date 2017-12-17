@@ -10,7 +10,7 @@
 
 # Let's get started. 
 
-Save These Files To Your  Downloads Folder And  Extract. [Download.](https://github.com/MrAppAndCrap/Esp8266_Deauther-Quick-Start-And-Install/archive/master.zip)  
+Save These Files To Your  Downloads Folder And Extract [Download.](https://github.com/MrAppAndCrap/Esp8266_Deauther-Quick-Start-And-Install/archive/master.zip)  
 You will need a program such as [WinRAR](https://www.rarlab.com/download.htm) Installed to be able to extract the files. 
 
 
