@@ -4,7 +4,7 @@
 
 
 # **Install Options**
-[Automatic_Install](#anchors-in-markdown)
+[Automatic_Install](#anchors-in-markdown) (Coming Soon)
 
 [Manual_Install](#anchors-in-markdown)
 
@@ -15,12 +15,10 @@ You will need a program such as [WinRAR](https://www.rarlab.com/download.htm) In
 
 
 
+[Automatic_Install](#anchors-in-markdown2) (Coming Soon)
 
 
 
-
-
-[Automatic_Install](#anchors-in-markdown2)
 
 [Manual_Install](#anchors-in-markdown2)
 
